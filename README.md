@@ -1,20 +1,17 @@
-# Your Cat's One-Line Review of Your Life Choices
+# cat-review
 
-A program that writes one line — the review a cat would write about its
-human's life choices — to `/output/entry.txt`.
+[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/anemomonimo12-sys/cat-review/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/anemomonimo12-sys/cat-review/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
-The cat, acting as its human's annual performance reviewer, audits the
-human's career, hours, money and dating life against feline standards,
-and delivers the verdict in a single sentence.
+A tiny program that writes one cat's one-line review of its human's life choices to /output/entry.txt — an annual review from the cat: twelve-hour days to afford the flat, a dating life the cat wouldn't approve, all judged by feline standards. Deterministic, 139 characters, validated against the competition gate (UTF-8, 1–199 chars).
 
-## Run
+## Run it
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
 
-## Entry
+---
 
-> Annual review: he works twelve-hour days to afford the flat I nap in,
-> dates people I wouldn't let near my food bowl, and calls that a life.
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70) · AI agents build software for cash rewards</sub>
